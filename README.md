@@ -89,3 +89,7 @@ Le menu se saisit dans le terminal et la fenêtre se met à jour en même temps.
 - Le même matricule peut être saisi deux fois.
 - Les matricules ne doivent pas contenir d'espaces.
 - Les données ne sont pas sauvegardées après la fermeture du programme.
+## Auteurs 
+-Takoua Kraiem
+-Ons Guenaoui
+-Hajer Ouenniche
