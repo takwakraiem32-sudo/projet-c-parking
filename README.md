@@ -5,7 +5,7 @@ Application en ligne de commande qui simule la gestion d'un parking de 8 places,
 ## Fonctionnalités
 
 - Entrée et sortie des voitures
-- Mise en file d'attente quand le parking est plein, avec entrée automatique dès qu'une place se libère
+- Mise en file d'attente quand le parking est plein, avec entrée automatique dès qu'une place se libère (5 MODULES SUPPLEMENTAIES)
 - Annulation d'une attente
 - Affichage du parking, de la file d'attente et des places numérotées
 - Changement de place et libération d'une place par son numéro
